@@ -37,7 +37,7 @@ The grid system is responsive, and the colums will re-arrange automatically depe
 
 Always with a row line.Put colums under row.
 
-```htmlmixed=
+```html
 <div class="row">
   <div class="col-xs">.col</div>
   <div class="col-xs">.col</div>
