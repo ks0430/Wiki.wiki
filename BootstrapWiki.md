@@ -1,5 +1,3 @@
-
-# Bootstrap 3
 Bootstrap is a free front-end framework for faster and easier web development.
 
 Bootstrap includes HTML and CSS based design templates for typography, forms, buttons, tables, navigation, modals, image carousels and many other, as well as optional JavaScript plugins
@@ -38,6 +36,7 @@ The grid system is responsive, and the colums will re-arrange automatically depe
 ### How to create coloums
 
 Always with a row line.Put colums under row.
+
 ```htmlmixed=
 <div class="row">
   <div class="col-xs">.col</div>
@@ -219,8 +218,10 @@ There are some points when use navBar:
         <span class="icon-bar"></span>
         <span class="icon-bar"></span> 
       </button>
+
       <a class="navbar-brand" href="#">WebSiteName</a>
     </div>
+
     <div class="collapse navbar-collapse" id="myNavbar">
       <!-- nav overwrite each element style,nav-bar overwrite it in one row-->
       <ul class="nav navbar-nav">
