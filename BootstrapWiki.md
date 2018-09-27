@@ -212,6 +212,7 @@ There are some points when use navBar:
 <nav class="navbar navbar-inverse">
   <div class="container-fluid">
     <div class="navbar-header">
+
       <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
         <!--Hamburger icon-->
         <span class="icon-bar"></span>
