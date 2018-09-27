@@ -9,7 +9,7 @@ Bootstrap includes HTML and CSS based design templates for typography, forms, bu
 
 ## .Container
 The main part of the whole layouts.The fluid one provides a full width of container.
-```htmlmixed=
+```html
 <!-- Basic Container -->
 <div class="container">
 ...
